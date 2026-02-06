@@ -4,7 +4,6 @@ A simple web app that uses a pretrained Hugging Face Transformers model to perfo
 Built with **Flask** on the backend and a clean, responsive UI on the frontend.
 
 ---
-
 ## Features
 
 - **Real‑time sentiment analysis** (positive / negative / neutral) for any input text
